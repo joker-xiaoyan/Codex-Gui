@@ -1,0 +1,17 @@
+appId: com.crypt1c.codex-gui
+productName: Codex GUI
+asar: false
+directories:
+  output: release
+files:
+  - package.json
+  - electron/**/*
+  - dist/**/*
+  - dist-server/**/*
+  - node_modules/**/*
+mac:
+  category: public.app-category.developer-tools
+  minimumSystemVersion: "12.0"
+  target:
+    - target: dir
+      arch: arm64
